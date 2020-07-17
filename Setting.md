@@ -4,4 +4,4 @@ Settings:
 
 * [Forest](https://github.com/xackery/mp/wiki/Forest)
 * [Village](https://github.com/xackery/mp/wiki/Village)
-* The Mill
+* [The Mill](https://github.com/xackery/mp/wiki/Mill)
