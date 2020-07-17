@@ -22,7 +22,7 @@ You are a traveler in a strange place. You hear whispers beckon you to enter the
 
 * [Forest](https://github.com/xackery/mp/wiki/Forest)
 * [Village](https://github.com/xackery/mp/wiki/Village)
-* [The Mill](https://github.com/xackery/mp/wiki/Mill)
+* [The Mill](https://github.com/xackery/mp/wiki/The-Mill)
 
 ### Game Design
 
