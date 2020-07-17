@@ -1,3 +1,5 @@
+### Area Specifications
+
 #### The Mill 
 * The Player enters the mill and walks down many corridors with horrifying sounds in the distance. (PLAY LOST IN VIVO!)
 * Resident Evil-2 inspired safe rooms and a gun! 
@@ -17,3 +19,21 @@
 * Machines whirr to life and the music becomes oppressive and harsh
 * Every good horror game has a mine section (that’s a fact)
 * Cultists have a horrifying abomination as the final boss/final encounter. *see image below*
+
+
+
+### Reference Image
+
+TODO Add image here
+
+### Area Plot
+
+TODO
+
+### Area Maps
+
+TODO
+
+### Area Flowchart
+
+TODO
