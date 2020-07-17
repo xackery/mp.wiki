@@ -13,7 +13,7 @@ You are a traveler in a strange place. You hear whispers beckon you to enter the
 
 ### Narrative
 
-* Story
+* [Plot](https://github.com/xackery/mp/wiki/Plot)
 * [Setting](https://github.com/xackery/mp/wiki/Setting)
 * Characters
 * Creatures
