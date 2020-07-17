@@ -26,7 +26,7 @@ You are a traveler in a strange place. You hear whispers beckon you to enter the
 
 ### Game Design
 
-* Story (Beats)
+* Story Beats
 * Mechanics
 
 ### Development
