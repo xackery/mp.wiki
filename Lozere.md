@@ -1,7 +1,7 @@
 # Lozere Pictures
 
-![Village](https://drive.google.com/file/d/1F6JZn0CEIe5gfJEWL8L7F9vZYrddblAW/view?usp=sharing)
-![House](https://drive.google.com/file/d/1Fjs4Ibxq9JK5RU8B9ucz2MwBwJdpjrjY/view?usp=sharing)
-![Saw Mill](https://drive.google.com/file/d/1EYv-6pzyS7ulZ5Orn6NaCz9qdpm96Rk6/view?usp=sharing)
-![Windmill](https://drive.google.com/file/d/1E_pxHClaKo2_jCmvIwl4gSyKf384JH0f/view?usp=sharing)
-![Highlevel View](https://drive.google.com/file/d/1E_pxHClaKo2_jCmvIwl4gSyKf384JH0f/view?usp=sharing)
+![Village](https://github.com/xackery/mp/blob/master/images/2a22f81562abf9e17f04bdd113a7b4ee.jpg?raw=true)
+![House](https://github.com/xackery/mp/blob/master/images/13852_a6.jpg?raw=true)
+![Saw Mill](https://github.com/xackery/mp/blob/master/images/ed42b929c6d680adfa6445428d1ec7e1.jpg?raw=true)
+![Windmill](https://github.com/xackery/mp/blob/master/images/moulin-3364213.jpg?raw=true)
+![Highlevel View](https://github.com/xackery/mp/blob/master/images/1472.jpg?raw=true)
