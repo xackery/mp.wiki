@@ -2,6 +2,6 @@ The game takes place in and around a village based on [Lozere](https://github.co
 
 Settings:
 
-* Forest
+* [Forest](https://github.com/xackery/mp/wiki/Forest)
 * Village
 * The Mill
