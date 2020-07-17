@@ -18,6 +18,10 @@ You are a traveler in a strange place. You hear whispers beckon you to enter the
 * Characters
 * Creatures
 
+### Areas
+
+* [Forest](https://github.com/xackery/mp/wiki/Forest)
+
 ### Game Design
 
 * Story (Beats)
