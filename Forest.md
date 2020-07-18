@@ -27,3 +27,15 @@ TODO
 ### Area Flowchart
 
 TODO
+
+### Prop Ideas
+
+- Overgrown mushrooms (glowing?)
+- Vines on floor
+- wooden stump (axe in a stump?)
+- grove of forests
+- tall grass
+- spikes with cultist head on it
+- cliff side
+- large rocks/boulders
+- (1900s era) lantern
