@@ -11,6 +11,7 @@
 * Ominous but not overtly threatening. 
 * Natural landscapes, total nature
 * Still has objects and notes to pick up and look at
+* Terrain shouldn't be flat--ensure there's some slopes and naturalness to the ground. 
 
 ### Reference Image
 
@@ -40,3 +41,4 @@ TODO
 - large rocks/boulders
 - (1900s era) lantern
 - river with rocks on side?
+- dirt mounds! 
