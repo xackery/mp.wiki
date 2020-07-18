@@ -29,3 +29,8 @@ TODO
 ### Area Flowchart
 
 TODO
+
+#### Prop Ideas
+
+- notes
+- diary, book
