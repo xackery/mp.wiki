@@ -39,3 +39,4 @@ TODO
 - cliff side
 - large rocks/boulders
 - (1900s era) lantern
+- river with rocks on side?
