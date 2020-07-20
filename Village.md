@@ -33,7 +33,7 @@ TODO
 
 #### Spectres
 ![Ghost](https://cdn.discordapp.com/attachments/731979945386967113/734898209918287973/Screen_Shot_2020-07-20_at_3.22.54_PM.png)
-- Ghost like creatures in the main town, emit the photo of a person's face looking upward, with an effect like wind being sucked out, in pain, the ghost portion is below, a bogart of sorts, the manifestation.. ?
+- Ghost like creatures in the main town, emit the photo of a person's face looking upward, with an effect like wind being sucked out, in pain, the ghost portion is below, a bogart of sorts, the manifestation.. ? Just an idea.
 
 #### Dames Blanches
 
