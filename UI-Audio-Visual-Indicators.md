@@ -17,4 +17,12 @@ First is a visual cue is only used when a monster is about to aggro or is aggrod
 
 Second is an audio cue: heavy breathing. This is the character telling the player something is not good. The heavy breathing only happens when a monster is KoS (potentially aggro if they move nearer) and the monster is in line of sight of the player. This audio will be rather quiet, a background sound, and will play any time the player faces a monster (with a delay going away if aggro'd, slowly fading away). The goal with this is to have a 'con' system to let a player know if something will attack immediately or not.
 
+### Inventory
+
+Instead of an inventory, we can use an active held item indicator on the bottom right. This is simply an icon of the weapon with a basic badge-like border, an ammo count on the icon if applicable. Any item with an interaction or puzzle goes in this window, meaning you can equip and "attack" a puzzle with it, to activate the solve/etc. By default, mouse scroll/number keys will map to this, and perhaps select on gamepad?
+
+### E - interact
+
+E and the gneeric "do" key on the gamepad will exist. When you get up closer to interactable objects, such as a trap door, a horse, or even something to hear the player talk about it, you press this button.
+
 
