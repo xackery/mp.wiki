@@ -27,7 +27,7 @@ You are a traveler in a strange place. You hear whispers beckon you to enter the
 ### Game Design
 
 * Story Beats
-* Mechanics
+* [Mechanics](https://github.com/xackery/mp/wiki/AI-and-Mob-Player-Mechanics)
 
 ### Development
 
