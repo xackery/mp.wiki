@@ -29,6 +29,28 @@ TODO
 
 TODO
 
+
+### Monsters
+
+#### Black Dog
+![Black Dog Photo](https://upload.wikimedia.org/wikipedia/commons/e/ef/Houn-53_-_The_coal-black_Hound_%28Hound_of_Baskervilles%29.jpg)
+- Appears as a shadow in the forest, never actually attackable, but exists. Attackable during village, when you get near a grave of a priest.
+- Lore: "The earliest known report of a black dog was in France in AD 856, when one was said to materialise in a church even though the doors were shut. The church grew dark as it padded up and down the aisle, as if looking for someone. The dog then vanished as suddenly as it had appeared"
+
+#### Cheval Gauvin
+![Cheval Gauvin photo](https://pbs.twimg.com/media/Cs9SKsfUsAEtMoY?format=jpg&name=small)
+- Sits idly, eerielie in an opening in the forest, seemingly unaffected by your presence. He eats grass idly.
+- If you move up to the horse and try to mount it, you will be put in a cutscene where you struggle as it dives into water to try to drown you.
+
+#### Canso (Mini Boss)
+
+- Drops Canso, a poem of courty love, one of the songs of the Trabodour. There are 7 total, scattered across the game, needed for the "true" ending of the game
+
+
+#### Dahu 
+![Dahu photo](https://upload.wikimedia.org/wikipedia/commons/9/96/Dahu_by_Philippe_Semeria.jpg) 
+- Goat found on mountain sides.
+
 ### Prop Ideas
 
 - Overgrown mushrooms (glowing?)
