@@ -4,6 +4,9 @@ Player movement has 3 stages based on his state. Out of combat, he is the fastes
 
 His backwards movement is reduced compared to forward movement as well.
 
+### Player no-control sequences
+Players at times will be put on a railed experience, typically after an interaction. For example, if they try the "mount" interaction on the horse, they will lose control and be played through a sequence, experiencing the bucking of the horse and ultimately falling into the water, almost drowning (if we keep this in). It also may be there is a log laying on the forest, and if you try to [e] stand on it, it will slide down and deal damage to you, putting you somewhere inaccessible before.
+
 ### Detection
 
 Most creatures see forward, a frontal cone radius, and have an overall limited distance (~30m?) vision compared to the player (~60m?). This gives the player opportunities to observe their guard patterns and make plans of how to either engage or evade combat, as running into creatures should be discouraged for a number of reasons.
