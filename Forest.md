@@ -50,6 +50,7 @@ TODO
 #### Dahu 
 ![Dahu photo](https://upload.wikimedia.org/wikipedia/commons/9/96/Dahu_by_Philippe_Semeria.jpg) 
 - Goat found on mountain sides.
+- This is similar to a snipe, most lore is basically "making dahu sounds, try to catch one with a bag, use pepper to attract it etc", and i'm not sure what the long term goals are.
 
 #### Chat d'argent/Mandragot/Matagot
 ![Chat d'Argent photo](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Kira_schwarze_katze.jpg/1200px-Kira_schwarze_katze.jpg)
