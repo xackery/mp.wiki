@@ -19,7 +19,7 @@ TODO Add image here
 
 ### Area Plot
 
-TODO
+- A lake being fed from rivers inside the village can be found in the village, inaccessible from the main village.
 
 ### Area Maps
 
@@ -28,6 +28,13 @@ TODO
 ### Area Flowchart
 
 TODO
+
+### Monsters
+
+#### Dames Blanches
+
+![Dames Blanches](https://ghosthosttravelguide.weebly.com/uploads/3/8/6/7/38676055/8556609.png?307)
+- Ghostly white woman, you will see her in the distance when in the village. She will make another appearance when leaving the underground portion of the mill, towards the lake sequence. When you leave the mill, from a cave below, she will have dialog as if rewarding you, but ends up attacking.
 
 #### Prop Ideas
 
