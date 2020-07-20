@@ -53,7 +53,7 @@ TODO
 
 #### Chat d'argent/Mandragot/Matagot
 ![Chat d'Argent photo](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Kira_schwarze_katze.jpg/1200px-Kira_schwarze_katze.jpg)
-- In the legend, it's a black cat with silver eyes, who walks in some mysterious places during the night and come back at dawn with some Louis d'Or for his master. If he refuses, the xat could prepare a cruel revenge.
+- In the legend, it's a black cat with silver eyes, who walks in some mysterious places during the night and come back at dawn with some Louis d'Or for his master. If he refuses, the cat could prepare a cruel revenge.
 - Black cat was considered like a symbol of misfortune during European medieval times. Many of them were burned for sorcery.
 
 ### Prop Ideas
