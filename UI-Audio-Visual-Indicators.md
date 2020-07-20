@@ -1,3 +1,6 @@
+When at full hp/sanity and no aggro, the UI is very very bare. At most, perhaps, is the icon indicator of what you're holding. When your screen is flooded with various effects, they are there only while a temporary status is impacting you, and fade naturally away once returning to full status.
+
+
 ### Health/Sanity
 
 There is no HP bar, instead, the beating of a heart is your HP indicator. It beats faster the closer you are to death/insanity. A visual indicator could be veins on the edge of the screen, pulsing with the sound, using a shader effect to control transparency and intensity. Increase speed along with the heart beat sound track, volume, etc pitch up as things get more intense (or play the loop faster). getting more intense the closer you are to death. You regenerate health at two different speeds when low, based on amount lost, and aggro status. Let's say, when at 9 HP the heart beat and sound is barely audible/visual, but the animation is enough to let them know it may be wise to rest a moment.
