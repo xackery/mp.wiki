@@ -23,7 +23,7 @@ Instead of an inventory, we can use an active held item indicator on the bottom 
 
 ### E - interact
 
-E and the gneeric "do" key on the gamepad will exist. When you get up closer to interactable objects, such as a trap door, a horse, or even something to hear the player talk about it, you press this button.
+E and the gneeric "do" key on the gamepad will exist. When you get up closer to interactable objects, such as a trap door, a horse, or even something to hear the player talk about it, you press this button. This is also how you pick up notes, ammo, and weapons.
 
 
 ### Mob effect indicators
