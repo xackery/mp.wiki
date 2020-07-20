@@ -26,3 +26,6 @@ Instead of an inventory, we can use an active held item indicator on the bottom 
 E and the gneeric "do" key on the gamepad will exist. When you get up closer to interactable objects, such as a trap door, a horse, or even something to hear the player talk about it, you press this button.
 
 
+### Mob effect indicators
+
+Certain monsters will have status effects that will impact the player. One could be that the ghost/spectres will shackle a player, making their movement hindered based on the distance they are to the ghost. The closer they are, the harder it is to run away. This is put on the player while the ghost has LoS on them, so taking a corner can break the shackles. The shackles can be seen from any angle, there is a foggy black cloud on the bottom of your screen emitting when this snare is in effect. Entire bottom half of screen.
