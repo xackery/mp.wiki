@@ -1,6 +1,5 @@
 ### Area Specifications
 
-* (^^^^ I think this grainy, pixelated filter will be an excellent look in a dark forest
 * Still in the forest!!! 
 * Early 20th Century style homes, some locked, some explorable 
 * Notes, notes, notes, notes. I’m talking poems, diary entries, newspaper entries, some creep’s weird journal scribblings, hunter’s notes, ton’s of fluff * to read and find. 
