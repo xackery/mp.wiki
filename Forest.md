@@ -70,3 +70,4 @@ TODO
 - (1900s era) lantern
 - river with rocks on side?
 - dirt mounds! 
+- [Crashed Car](https://github.com/xackery/mp/issues/10)
