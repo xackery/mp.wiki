@@ -23,7 +23,7 @@ TODO
 
 ### Area Maps
 
-TODO
+https://media.discordapp.net/attachments/732483315923419246/735214936288133152/image0.jpg?width=747&height=996
 
 ### Area Flowchart
 
