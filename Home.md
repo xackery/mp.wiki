@@ -17,6 +17,7 @@ You are a traveler in a strange place. You hear whispers beckon you to enter the
 * [Setting](https://github.com/xackery/mp/wiki/Setting)
 * Characters
 * [Creatures](https://github.com/xackery/mp/wiki/Forest#monsters)
+* [Music/SFX](https://github.com/xackery/mp/wiki/Music-SFX)
 
 ### Areas
 
