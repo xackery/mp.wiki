@@ -1,10 +1,8 @@
 ### Area Specifications
 
-* The game is introduced with a voice acted french poem (working on that!) 
 * Player starts at the edge of the forest’s entrance, there is no way back, as you’re on a cliffside. 
 * Starts in Day-time, gradually gets darker the deeper you go.
-* I still like the Lancelot idea as the main character, and thus I went with the lady of the lake as an ending teaser. 
-* Player see’s cryptic objects (like a hanging skull) at the entrance 
+* Player see’s cryptic objects at the entrance
 * Soft & ominous music 
 * Wind blowing through leaves, animal sound effects 
 * Darkness surrounding you through the trees 
@@ -12,6 +10,7 @@
 * Natural landscapes, total nature
 * Still has objects and notes to pick up and look at
 * Terrain shouldn't be flat--ensure there's some slopes and naturalness to the ground. 
+* Glowing mushrooms to brighten up. 
 
 ### Reference Image
 
@@ -23,7 +22,7 @@ TODO
 
 ### Area Maps
 
-https://media.discordapp.net/attachments/732483315923419246/735214936288133152/image0.jpg?width=747&height=996
+
 
 ### Area Flowchart
 
