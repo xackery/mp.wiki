@@ -1,4 +1,4 @@
-The game takes place in and around a village based on [Lozere](https://github.com/xackery/mp/wiki/Lozere), a village in France
+The game takes place in the 1890s France and the village is based on [Lozere](https://github.com/xackery/mp/wiki/Lozere), a village in France
 
 Settings:
 
