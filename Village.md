@@ -12,7 +12,9 @@ TODO Add image here
 
 ### Area Plot
 
-- A lake being fed from rivers inside the village can be found in the village, inaccessible from the main village. The lady of the lakes wades in these mythical waters. She has dialogue but its unintelligible *but we have subs* 
+- A lake being fed from rivers inside the village can be found in the village, inaccessible from the main village. The lady of the lakes wades in these mythical waters. She has dialogue but its unintelligible *but we have subs.* She tasks the player with retrieving her blessed sword from the below the mill. She tells you which way to leave the village to find the path to the Mill. 
+
+* she encourages player to take whatever they can find from the village itself, in preparation for invading the Mill 
 
 ### Area Maps
 
