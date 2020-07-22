@@ -6,3 +6,6 @@ The whispers are the goading voice of the Lady of the Lake, whose waters are bei
 
 The player will come face to face with the Lady, who offers a quest to the player. Retrieve her blessed sword from deep within the winding catacombs below the Lumber Mill and return it to her for a modest reward.
 
+The player will journey through the mill and find through waves of monsters and deranged villagers. Deep below, they will find the sword. Empowered with the sword, the player carves a path back to the lady and returns her possession. 
+
+She ominously thanks the player. Her looming smile creates a feeling of unease. 
