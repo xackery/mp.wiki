@@ -12,7 +12,7 @@ TODO Add image here
 
 ### Area Plot
 
-- A lake being fed from rivers inside the village can be found in the village, inaccessible from the main village.
+- A lake being fed from rivers inside the village can be found in the village, inaccessible from the main village. The lady of the lakes wades in these mythical waters. She has dialogue but its unintelligible *but we have subs* 
 
 ### Area Maps
 
