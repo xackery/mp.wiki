@@ -1,17 +1,10 @@
 ### Area Specifications
 
-* Still in the forest!!! 
+* Still in the forest!
 * Early 20th Century style homes, some locked, some explorable 
-* Notes, notes, notes, notes. I’m talking poems, diary entries, newspaper entries, some creep’s weird journal scribblings, hunter’s notes, ton’s of fluff * to read and find. 
-* Melancholic, exploration focused section
-* Open ended level, wide area for exploration, perhaps intentionally confusing 
-* Basement’s with hidden secrets, like shrines, notes, corpses.
-* Burial mound in the village (literal dirt mound, for design purpose sake) 
-* Mounting ominous atmosphere
-* Maybe Patrolling enemies to stealth around?
-* Figure standing in the trees from afar
-* Player finds a key and a flashlight. 
-* Key opens a gate to the next area
+* Hidden collectables behind mini-bosses. - needed for true ending 
+* Infinite ammo weapon somewhere (axe?) 
+* Access the cave to meet the Lady of the Lake (necessary for progression--she gives you the quest to find the sword from the mill) 
 
 ### Reference Image
 
