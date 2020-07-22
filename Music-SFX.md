@@ -9,9 +9,10 @@
 * * Inspired by Ocarina of Time Forest Theme
 
 ### Safe Room
-* [BGM WIP](https://soundcloud.com/corbins/safe-room-wip-1/s-lBmRAaP56sm)
+* [BGM Final Draft](https://soundcloud.com/corbins/safe-room-final-1/s-3YwyVATVYlw)
 * * Dreamy feel, they shouldn't feel "safe" necessarily, just not in danger
-* * Currently unsure if it's too drastic of a change in mood. I like the pads and the chords, but I need to find better harmonization that won't be as grating, or switch it up a little bit with a B section
+* * Currently unsure if it's too drastic of a change in mood.
+* * Swapped around harmonization instrumentation to let it loop a bit nicer, maybe needs some more EQ/FX as well.
 
 ## Unsorted Music
 * [Melancholy WIP](https://soundcloud.com/corbins/melancholy-maybe-wip-1/s-W8WWTzBzHll)
