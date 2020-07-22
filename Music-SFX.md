@@ -2,8 +2,10 @@
 ## Area Music
 ### Forest Area
 
-* [BGM WIP](https://soundcloud.com/corbins/forest-wip-1/s-UnbB8HzmwTk)
-* * I like the spooky pads and windchimes
+* [BGM Final Draft](https://soundcloud.com/corbins/forest-final-1/s-Z4xgmQY668s)
+* * I like the spooky pads and clattering.
+* * Choir melody adds some variation to hopefully make it less annoying to loop.
+* * Rain sounds add some texture and atmosphere.
 * * Inspired by Ocarina of Time Forest Theme
 
 ## Unsorted Music
