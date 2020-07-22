@@ -1,16 +1,14 @@
 ### Area Specifications
-
-* Player starts at the edge of the forest’s entrance, there is no way back, as you’re on a cliffside. 
-* Starts in Day-time, gradually gets darker the deeper you go.
-* Player see’s cryptic objects at the entrance
-* Soft & ominous music 
+* Starts after FMV Cutscene. 
+* The Lady of the Lake's whispers invite you forward
+* ominous music 
 * Wind blowing through leaves, animal sound effects 
 * Darkness surrounding you through the trees 
 * Ominous but not overtly threatening. 
-* Natural landscapes, total nature
-* Still has objects and notes to pick up and look at
+* Natural landscapes
+* Encounters with mythical wildlife (i.e, visual set pieces not combat)
 * Terrain shouldn't be flat--ensure there's some slopes and naturalness to the ground. 
-* Glowing mushrooms to brighten up. 
+* Glowing mushrooms to brighten up.
 
 ### Reference Image
 
