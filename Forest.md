@@ -56,6 +56,11 @@ TODO
 
 ### Prop Ideas
 
+- Trees (several variants)
+- Tall grass
+- Stones
+- Small flowers
+- Bushes
 - Overgrown mushrooms (glowing?)
 - Vines on floor
 - wooden stump (axe in a stump?)
@@ -69,3 +74,5 @@ TODO
 - dirt mounds! 
 - [Crashed Car](https://github.com/xackery/mp/issues/10)
 - broken trees
+- Dead animals? (Deer?)
+- Small bridge over stream/river
