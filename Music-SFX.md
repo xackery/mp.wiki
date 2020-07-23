@@ -15,10 +15,9 @@
 * * Swapped around harmonization instrumentation to let it loop a bit nicer, maybe needs some more EQ/FX as well.
 
 ## Unsorted Music
-* [Melancholy WIP](https://soundcloud.com/corbins/melancholy-maybe-wip-1/s-W8WWTzBzHll)
+* [Melancholy WIP](https://soundcloud.com/corbins/melancholy-maybe-wip-2/s-0YgL5cqLyj7)
 * * I think this would make a narrative piece somewhere, or maybe something peaceful somewhere? Calm before the storm.
-* * Inspired by Silent Hill 2 soundtrack
-* * PS This track is unquantized, sorry for the sloppy trumpet especially!
+* * Quantization mostly, but not entirely fixed up
 
 # SFX
 
