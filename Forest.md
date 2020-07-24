@@ -1,7 +1,7 @@
 ### Subareas
 
 * Hallucination path
-* [Small Pool (Hub)](https://github.com/xackery/mp/wiki/SmallPoolHub)
+* [Small Pool (Hub)](https://github.com/xackery/mp/wiki/Small-Pool-(Hub))
 
 ### Area Specifications
 * Starts after FMV Cutscene. 
