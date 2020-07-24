@@ -14,10 +14,17 @@
 * * Currently unsure if it's too drastic of a change in mood.
 * * Swapped around harmonization instrumentation to let it loop a bit nicer, maybe needs some more EQ/FX as well.
 
+### Sawmill
+* [BGM WIP 1](https://soundcloud.com/corbins/sawmill-wip-1/s-NwWsYkCDi4G)
+* * WARNING: This track is really unsettling right now, need to tone down the creepiness
+
 ## Unsorted Music
 * [Melancholy WIP](https://soundcloud.com/corbins/melancholy-maybe-wip-2/s-0YgL5cqLyj7)
 * * I think this would make a narrative piece somewhere, or maybe something peaceful somewhere? Calm before the storm.
 * * Quantization mostly, but not entirely fixed up
+
+* [Industrial/Action WIP](https://soundcloud.com/corbins/industrial-maybe-wip-1/s-fwHbSNd3wqv)
+* * This track is like a cool retro doom song, now where can it go...
 
 # SFX
 ## PC sounds
