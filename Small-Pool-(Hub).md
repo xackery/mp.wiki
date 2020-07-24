@@ -5,7 +5,7 @@ Drinking from the pool of water restores you.
 ### Connections
 
 * Hallucination path (entry only)
-* Forest Maze
+* Deep Forest
 * Monastary
 * Mini-boss Arena
 * Cottage -> Ledge area -> Village
