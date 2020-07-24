@@ -1,3 +1,8 @@
+### Subareas
+
+* Hallucination path
+* [Small Pool (Hub)](https://github.com/xackery/mp/wiki/SmallPoolHub)
+
 ### Area Specifications
 * Starts after FMV Cutscene. 
 * The Lady of the Lake's whispers invite you forward
