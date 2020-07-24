@@ -2,7 +2,7 @@
 
 * Hallucination path
 * [Small Pool (Hub)](https://github.com/xackery/mp/wiki/Small-Pool-(Hub))
-* Forest Maze
+* Deep Forest
 * Monastery
 * Cottage
 * Ledge
