@@ -2,6 +2,10 @@
 
 * Hallucination path
 * [Small Pool (Hub)](https://github.com/xackery/mp/wiki/Small-Pool-(Hub))
+* Forest Maze
+* Monastery
+* Cottage
+* Ledge
 
 ### Area Specifications
 * Starts after FMV Cutscene. 
