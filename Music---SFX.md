@@ -20,5 +20,59 @@
 * * Quantization mostly, but not entirely fixed up
 
 # SFX
+## PC sounds
+### Movement
+* Walk cycle
+* Run cycle
+* Jumping & landing
 
-Nothing here yet
+### Combat
+* Attacks with each weapon - gun shots, sword swings
+* Getting hit
+* Death
+
+### Misc.
+* Voice over?
+* Reactions?
+
+## Entity sounds
+### Monsters
+* Movement
+* Attacks
+* Getting hit
+* Getting killed
+
+### Cultists
+* Movement
+* Attacks
+* Getting hit
+* Getting killed
+
+## Environmental sounds
+### Forest
+* Ambience - wind blowing, leaves rustling, crickets
+* Footsteps on forest terrain
+
+### Village
+* Darker ambience, still
+* Voices and whispers
+* Footsteps on wooden planks
+
+### Mill
+* Horrible mill noises
+* Saws and whirring gears
+* Progressively more corrupted sounds
+* Chaos
+
+### Mines
+* Damp, cold ambience
+* Uncanny
+* Extreme reverb footsteps
+
+## Misc. Sounds
+### Objects
+* opening doors, picking up items, etc.
+
+### UI
+* menu navigation sounds
+* escape button
