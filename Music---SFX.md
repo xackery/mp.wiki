@@ -27,9 +27,30 @@
 * I think this would make a narrative piece somewhere, or maybe something peaceful somewhere? Calm before the storm.
 * Quantization mostly, but not entirely fixed up
 
-
 [Industrial/Action WIP](https://soundcloud.com/corbins/industrial-maybe-wip-1/s-fwHbSNd3wqv)
 * This track is like a cool retro doom song, now where can it go...
+
+## Songs Needed
+NOTE: these are subject to change as the story is not stable yet.
+
+* Title screen and/or intro music
+* Start of game, entry into forest
+* Encounter with Lady? (I think I'm a bit behind but I remember reading this)
+* ~~Safe Room~~
+* ~~Continuing through forest~~
+* Entry, exploration in village
+* The mayor's house
+* ~~Monastery~~
+* Passing the gate, path to the mill
+* Lumberyard
+* Mill interior
+* ~~Mill gets scary~~
+* Escape to the mines
+* Exploration of the mines
+* Finding the sword
+* Escaping to the surface
+* Confrontation with the Lady
+* Credits music
 
 # SFX
 ## PC sounds
