@@ -15,8 +15,12 @@
 * Swapped around harmonization instrumentation to let it loop a bit nicer, maybe needs some more EQ/FX as well.
 
 ### Sawmill
-[BGM WIP 1](https://soundcloud.com/corbins/sawmill-wip-1/s-NwWsYkCDi4G)
-* WARNING: This track is really unsettling right now, need to tone down the creepiness
+[BGM Final Draft](https://soundcloud.com/corbins/sawmill-final-1/s-W7xLQP2QsCF)
+* Pretty Atonal, but there are some strings to help balance that out a little
+
+### Monastery
+[BGM WIP 1](https://soundcloud.com/corbins/monastery-wip-1/s-cEpRUA2WPSJ)
+* Empty, I need a part B, but I like the minimal instrumentation and vinyl crack
 
 ## Unsorted Music
 [Melancholy WIP](https://soundcloud.com/corbins/melancholy-maybe-wip-2/s-0YgL5cqLyj7)
