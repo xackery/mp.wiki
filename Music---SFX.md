@@ -19,8 +19,14 @@
 * Pretty Atonal, but there are some strings to help balance that out a little
 
 ### Monastery
-[BGM WIP 1](https://soundcloud.com/corbins/monastery-wip-1/s-cEpRUA2WPSJ)
-* Empty, I need a part B, but I like the minimal instrumentation and vinyl crack
+[Final 1](https://soundcloud.com/corbins/monastery-final-1/s-yHr2DjjSCuE)
+* Empty, I need a part B, but I like the minimal instrumentation
+* The transition for the loop could use a little bit of love
+
+### Mills
+[Mines WIP 1](https://soundcloud.com/corbins/mines-wip-1/s-KYFov1RDr9V)
+* Nice drone sound
+* Just need some mixing and a little bit of variation
 
 ## Unsorted Music
 [Melancholy WIP](https://soundcloud.com/corbins/melancholy-maybe-wip-2/s-0YgL5cqLyj7)
