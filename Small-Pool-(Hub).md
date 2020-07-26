@@ -34,6 +34,8 @@ These planks I intend to use for "leaps of faith", animated jump sequences that 
 
 A little bit of wild magic!
 
+[#18](https://github.com/xackery/mp/issues/18)
+
 ![Stone Obelisks](https://github.com/xackery/mp/blob/master/ld/forest/images/stone-obelisks.png)
 
 #### Rocks with moss
