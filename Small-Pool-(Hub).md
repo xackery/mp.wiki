@@ -42,7 +42,7 @@ A little bit of wild magic!
 
 We need big mossy rocks to create map boundaries
 
-[#19]https://github.com/xackery/mp/issues/19
+[#19](https://github.com/xackery/mp/issues/19)
 
 ![Rocks with moss](https://github.com/xackery/mp/blob/master/ld/forest/images/mossy-big-rocks.png)
 
