@@ -52,7 +52,7 @@ NOTE: these are subject to change as the story is not stable yet.
 * Mill interior
 * ~~Mill gets scary~~
 * Escape to the mines
-* Exploration of the mines
+* ~~Exploration of the mines~~
 * Finding the sword
 * Escaping to the surface
 * Confrontation with the Lady
