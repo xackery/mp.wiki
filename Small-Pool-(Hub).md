@@ -16,19 +16,19 @@ Drinking from the pool of water restores you.
 
 Trees feature prominently in the entire forest area. Would be good to have 4 or 5 variations. Also note, rocks in the back could be a way to create map edge boundaries if we had 4 or 5 rock models
 
-![Trees](https://github.com/xackery/mp/blob/master/ld/forest/images/trees.png)
+![Trees](https://github.com/xackery/mp/blob/master/art/maps/forest/_wiki/trees.png)
 
 #### Rock faces
 
 This area needs some rock faces which the player will traverse down
 
-![Rock faces](https://github.com/xackery/mp/blob/master/ld/forest/images/rock-faces.png)
+![Rock faces](https://github.com/xackery/mp/blob/master/art/maps/forest/_wiki/rock-faces.png)
 
 #### Little planks
 
 These planks I intend to use for "leaps of faith", animated jump sequences that get you to the next area with style. Think Uncharted
 
-![Little plank](https://github.com/xackery/mp/blob/master/ld/forest/images/little-plank-for-action.png)
+![Little plank](https://github.com/xackery/mp/blob/master/art/maps/forest/_wiki/little-plank-for-action.png)
 
 #### Stone Obelisks
 
@@ -36,7 +36,7 @@ A little bit of wild magic!
 
 [#18](https://github.com/xackery/mp/issues/18)
 
-![Stone Obelisks](https://github.com/xackery/mp/blob/master/ld/forest/images/stone-obelisks.png)
+![Stone Obelisks](https://github.com/xackery/mp/blob/master/art/maps/forest/_wiki/stone-obelisks.png)
 
 #### Rocks with moss
 
@@ -44,20 +44,20 @@ We need big mossy rocks to create map boundaries
 
 [#19](https://github.com/xackery/mp/issues/19)
 
-![Rocks with moss](https://github.com/xackery/mp/blob/master/ld/forest/images/mossy-big-rocks.png)
+![Rocks with moss](https://github.com/xackery/mp/blob/master/art/maps/forest/_wiki/mossy-big-rocks.png)
 
 #### Dead Tree
 
-![Dead tree](https://github.com/xackery/mp/blob/master/ld/forest/images/dead-tree.png)
+![Dead tree](https://github.com/xackery/mp/blob/master/art/maps/forest/_wiki/dead-tree.png)
 
 #### Cottage
 
 This cottage has a locked door. Monestary gives you the key, which leads to the next area.  It should exude mystery (and maybe a little bit of smoke out of the chimney?)
 
-![Cottage](https://github.com/xackery/mp/blob/master/ld/forest/images/cottage-in-pool.png)
+![Cottage](https://github.com/xackery/mp/blob/master/art/maps/forest/_wiki/cottage-in-pool.png)
 
 #### Mini boss path
 
 This broken tree will be a future access if one were to backtrack for the 100% ending.  Maybe a grappling hook, or shoot something to drop the tree, creating a bridge
 
-![river crossing](https://github.com/xackery/mp/blob/master/ld/forest/images/river-rapids-with-broken-tree.png)
+![river crossing](https://github.com/xackery/mp/blob/master/art/maps/forest/_wiki/river-rapids-with-broken-tree.png)
