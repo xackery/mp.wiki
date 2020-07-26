@@ -23,7 +23,7 @@
 * Empty, I need a part B, but I like the minimal instrumentation
 * The transition for the loop could use a little bit of love
 
-### Mills
+### Mines
 [Mines WIP 1](https://soundcloud.com/corbins/mines-wip-1/s-KYFov1RDr9V)
 * Nice drone sound
 * Just need some mixing and a little bit of variation
