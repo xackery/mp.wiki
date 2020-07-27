@@ -19,12 +19,12 @@
 * Pretty Atonal, but there are some strings to help balance that out a little
 
 ### Monastery
-[Final Draft 1](https://soundcloud.com/corbins/monastery-final-1/s-yHr2DjjSCuE)
+[BGM Final Draft](https://soundcloud.com/corbins/monastery-final-1/s-yHr2DjjSCuE)
 * Empty, I need a part B, but I like the minimal instrumentation
 * The transition for the loop could use a little bit of love
 
 ### Mines
-[Mines Final Draft 1](https://soundcloud.com/corbins/mines-final-1/s-4Kuk4f4Cmov)
+[BGM Final Draft](https://soundcloud.com/corbins/mines-final-1/s-4Kuk4f4Cmov)
 * Nice drone sound
 
 ## Unsorted Music
