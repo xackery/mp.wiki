@@ -24,7 +24,7 @@
 * The transition for the loop could use a little bit of love
 
 ### Mines
-[Mines WIP 1](https://soundcloud.com/corbins/mines-wip-1/s-KYFov1RDr9V)
+[Mines Final Draft 1](https://soundcloud.com/corbins/mines-final-1/s-4Kuk4f4Cmov)
 * Nice drone sound
 * Just need some mixing and a little bit of variation
 
