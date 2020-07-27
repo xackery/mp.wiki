@@ -26,7 +26,6 @@
 ### Mines
 [Mines Final Draft 1](https://soundcloud.com/corbins/mines-final-1/s-4Kuk4f4Cmov)
 * Nice drone sound
-* Just need some mixing and a little bit of variation
 
 ## Unsorted Music
 [Melancholy WIP](https://soundcloud.com/corbins/melancholy-maybe-wip-2/s-0YgL5cqLyj7)
