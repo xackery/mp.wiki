@@ -14,17 +14,23 @@ Drinking from the pool of water restores you.
 
 #### Trees
 
+[#25](https://github.com/xackery/mp/issues/25)
+
 Trees feature prominently in the entire forest area. Would be good to have 4 or 5 variations. Also note, rocks in the back could be a way to create map edge boundaries if we had 4 or 5 rock models
 
 ![Trees](https://github.com/xackery/mp/blob/master/art/maps/forest/_wiki/trees.png)
 
 #### Rock faces
 
+(Finished? With obelisk?)
+
 This area needs some rock faces which the player will traverse down
 
 ![Rock faces](https://github.com/xackery/mp/blob/master/art/maps/forest/_wiki/rock-faces.png)
 
 #### Little planks
+
+[#24](https://github.com/xackery/mp/issues/24)
 
 These planks I intend to use for "leaps of faith", animated jump sequences that get you to the next area with style. Think Uncharted
 
@@ -59,7 +65,7 @@ This cottage has a locked door. Monestary gives you the key, which leads to the 
 ![Cottage](https://github.com/xackery/mp/blob/master/art/maps/forest/_wiki/cottage-in-pool.png)
 
 #### Mini boss path
-[#22](https://github.com/xackery/mp/issues/22)
+[#23](https://github.com/xackery/mp/issues/23)
 
 This broken tree will be a future access if one were to backtrack for the 100% ending.  Maybe a grappling hook, or shoot something to drop the tree, creating a bridge
 
