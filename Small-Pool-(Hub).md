@@ -48,15 +48,18 @@ We need big mossy rocks to create map boundaries
 
 #### Dead Tree
 
+[#22](https://github.com/xackery/mp/issues/22)
+
 ![Dead tree](https://github.com/xackery/mp/blob/master/art/maps/forest/_wiki/dead-tree.png)
 
 #### Cottage
-
+[#21](https://github.com/xackery/mp/issues/21)
 This cottage has a locked door. Monestary gives you the key, which leads to the next area.  It should exude mystery (and maybe a little bit of smoke out of the chimney?)
 
 ![Cottage](https://github.com/xackery/mp/blob/master/art/maps/forest/_wiki/cottage-in-pool.png)
 
 #### Mini boss path
+[#22](https://github.com/xackery/mp/issues/22)
 
 This broken tree will be a future access if one were to backtrack for the 100% ending.  Maybe a grappling hook, or shoot something to drop the tree, creating a bridge
 
